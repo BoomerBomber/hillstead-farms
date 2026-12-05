@@ -3,6 +3,10 @@
    Palette taken from the printed farm sheets: warm paper, near-black
    ink, tan highlight. The official barn logo is the anchor.
    Type: Playfair Display (display) · EB Garamond (body) · Dancing Script (accents)
+
+   AFTER EDITING THIS FILE, bump the ?v= date on the stylesheet link in
+   index.html, price-list.html and links.html. Without it browsers keep
+   serving their cached copy and the new HTML renders against old rules.
    ============================================================ */
 :root{
   --cream:      #FAF6EB;
