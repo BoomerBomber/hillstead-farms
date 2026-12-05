@@ -78,6 +78,42 @@
   .pl-cta .slogan{font-family:var(--font-script);font-weight:600;font-size:31px;color:var(--green)}
   .pl-cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
   .pl-cta .fine{margin-top:22px;font-size:16px;color:var(--ink-soft)}
+
+  /* ---------- on paper ----------
+     This page doubles as the sheet people stick on the fridge, so printing
+     it drops the site chrome and tightens the spacing onto one page. */
+  @media print{
+    @page{margin:12mm}
+    .skip-link,.nav,footer,.pl-cta .btns{display:none !important}
+    body{background:#fff;overflow:visible;line-height:1.45}
+    body::after{display:none}            /* paper grain reads as a grey wash in print */
+    .pl-page{padding:0}
+    .sec-pad{padding:0}
+    .container{max-width:none;padding:0}
+    .pl-head .mark{width:58px;height:46px;margin-bottom:0}
+    .pl-head h1{font-size:25pt;line-height:1}
+    .pl-head .kicker{margin-top:6px;font-size:8pt}
+    .pl-promise{max-width:none;margin-top:9px;font-size:9.5pt;line-height:1.4}
+    .pl-lead{margin-top:7px;font-size:8pt}
+    .pl-lead::before,.pl-lead::after{width:38px}
+    .pl-sec{margin-top:16px;page-break-inside:avoid}
+    .pl-sec-head .script{font-size:14pt}
+    .pl-sec-head h2{font-size:9.5pt;letter-spacing:.2em}
+    .pl-cols{margin-top:6px}
+    .pl-cols span{width:72px;font-size:7.5pt;letter-spacing:.1em}
+    .pl-row{margin-top:8px}
+    .pl-row .nm,.pl-row .p{font-size:12pt}
+    .pl-row .p{width:72px}
+    .pl-row .p .u{font-size:7pt;margin-top:0}
+    .pl-note{font-size:9pt;line-height:1.35;margin-top:1px}
+    .pl-cta{margin-top:18px}
+    .pl-cta .line{margin-bottom:12px}
+    .pl-cta .slogan{font-size:15pt}
+    .pl-cta .fine{margin-top:7px;font-size:8.5pt}
+    .pl-cta .fine a{text-decoration:none}
+    .pl-print-phone{display:block;margin-top:8px;font-size:10.5pt;font-weight:600;color:var(--green-deep)}
+  }
+  .pl-print-phone{display:none}
 </style>
 </head>
 <body>
@@ -93,6 +129,7 @@
     <nav class="nav-links" aria-label="Primary">
       <a href="index.html#gallery">Gallery</a>
       <a href="index.html#stand">Farm Stand</a>
+      <a href="price-list.html" aria-current="page">Price List</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <div class="nav-cta">
@@ -189,6 +226,7 @@
           <a class="btn btn-gold" href="tel:+16153377034">Call 615-337-7034</a>
           <a class="btn btn-ghost on-cream" href="sms:+16153377034?body=Hi%20Hillstead%20Farms%2C%20I%E2%80%99d%20like%20to%20order%3A%20">Text an Order</a>
         </div>
+        <p class="pl-print-phone">Hillstead Farms · Cottontown, TN · 615-337-7034 · thehillsteadfarms.com</p>
         <p class="fine">Availability changes week to week — <a class="pricelink" href="index.html#stand">see what's fresh right now</a>.</p>
       </div>
 
@@ -203,6 +241,7 @@
       <a href="index.html#farm">The Farm</a>
       <a href="index.html#gallery">Gallery</a>
       <a href="index.html#stand">Farm Stand</a>
+      <a href="price-list.html" aria-current="page">Price List</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <p class="addr">Cottontown, Tennessee<br>

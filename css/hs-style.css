@@ -127,6 +127,10 @@ body::after{
   background:var(--gold);transition:width .3s var(--ease);
 }
 .nav-links a:hover::after{width:100%}
+/* The page you are already on keeps its underline drawn. */
+.nav-links a[aria-current="page"]{color:var(--gold)}
+.nav-links a[aria-current="page"]::after{width:100%}
+footer .foot-links a[aria-current="page"]{color:var(--cream)}
 .nav-cta{white-space:nowrap}
 .nav .btn{padding:11px 22px;font-size:15.5px}
 
