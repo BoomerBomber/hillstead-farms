@@ -21,10 +21,6 @@
     "flour": {
       "status": "available",
       "note": "Milled to order"
-    },
-    "pie": {
-      "status": "ask",
-      "note": ""
     }
   }
 }
