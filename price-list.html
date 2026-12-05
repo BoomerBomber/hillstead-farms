@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Price List — Hillstead Farms</title>
-<meta name="description" content="Hillstead Farms price list — sourdough sandwich loaves, artisan loaves, farm-fresh eggs, and fresh-milled flour. Cottontown, Tennessee.">
+<meta name="description" content="Hillstead Farms price list — pasture-raised chicken, sourdough sandwich and artisan loaves, cookies and fried pies, whipped tallow moisturizer, laundry soap, eggs, and fresh-milled flour. Cottontown, Tennessee.">
 <meta property="og:title" content="Price List — Hillstead Farms">
-<meta property="og:description" content="Sourdough, eggs, and fresh-milled flour from our fifty-acre family farm in Cottontown, TN.">
+<meta property="og:description" content="Sourdough, chicken, sweets, tallow moisturizer, eggs, and fresh-milled flour from our fifty-acre family farm in Cottontown, TN.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#F7F2E5">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -61,6 +61,15 @@
     letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep);margin-top:2px;
   }
   .pl-note{margin:6px 0 0 4px;font-size:18px;line-height:1.5;color:var(--ink-soft)}
+  /* size/weight qualifier riding alongside a product name */
+  .pl-row .amp{font-family:var(--font-body);font-weight:500}
+  .pl-row .qt{
+    font-family:var(--font-body);font-weight:600;font-size:13px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--gold-deep);white-space:nowrap;margin-left:6px;
+  }
+  .pl-note b{color:var(--green);font-weight:600}
+  .pl-scents{color:var(--ink-soft)}
+  .pl-scents em{font-style:italic;opacity:.85}
   .pl-note em{color:var(--green);font-style:italic}
 
   @media(max-width:600px){
@@ -79,6 +88,8 @@
   .pl-cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
   .pl-cta .fine{margin-top:22px;font-size:16px;color:var(--ink-soft)}
 
+  .pl-print-phone{display:none}   /* paper only — must stay ABOVE the print block */
+
   /* ---------- on paper ----------
      This page doubles as the sheet people stick on the fridge, so printing
      it drops the site chrome and tightens the spacing onto one page. */
@@ -90,22 +101,30 @@
     .pl-page{padding:0}
     .sec-pad{padding:0}
     .container{max-width:none;padding:0}
-    .pl-head .mark{width:58px;height:46px;margin-bottom:0}
-    .pl-head h1{font-size:25pt;line-height:1}
+    .pl-head .mark{width:54px;height:43px;margin:0 auto 7px}
+    .pl-head h1{font-size:25pt;line-height:1.08}
     .pl-head .kicker{margin-top:6px;font-size:8pt}
     .pl-promise{max-width:none;margin-top:9px;font-size:9.5pt;line-height:1.4}
     .pl-lead{margin-top:7px;font-size:8pt}
     .pl-lead::before,.pl-lead::after{width:38px}
-    .pl-sec{margin-top:16px;page-break-inside:avoid}
+    /* A 15-item list will not fit one page in a single column at a readable
+       size, so on paper it flows into two, the way a printed sheet does. */
+    .pl-sheet{column-count:2;column-gap:9mm}
+    .pl-sec{margin:0 0 13px;break-inside:avoid;page-break-inside:avoid}
+    .pl-sec:first-child{margin-top:0}
+    .pl-sec-head{gap:8px}
+    .pl-sec-head::after{min-width:12px}
+    .pl-row .nm,.pl-row .p{font-size:10.5pt}
+    .pl-row .dots{border-bottom-width:2px}
     .pl-sec-head .script{font-size:14pt}
     .pl-sec-head h2{font-size:9.5pt;letter-spacing:.2em}
     .pl-cols{margin-top:6px}
-    .pl-cols span{width:72px;font-size:7.5pt;letter-spacing:.1em}
-    .pl-row{margin-top:8px}
-    .pl-row .nm,.pl-row .p{font-size:12pt}
-    .pl-row .p{width:72px}
+    .pl-cols span{width:58px;font-size:7pt;letter-spacing:.06em}
+    .pl-row{margin-top:7px;gap:8px}
+    .pl-row .p{width:58px}
     .pl-row .p .u{font-size:7pt;margin-top:0}
-    .pl-note{font-size:9pt;line-height:1.35;margin-top:1px}
+    .pl-note{font-size:8pt;line-height:1.3;margin-top:1px}
+    .pl-row .qt{font-size:7pt;letter-spacing:.06em;margin-left:5px}
     .pl-cta{margin-top:18px}
     .pl-cta .line{margin-bottom:12px}
     .pl-cta .slogan{font-size:15pt}
@@ -113,7 +132,6 @@
     .pl-cta .fine a{text-decoration:none}
     .pl-print-phone{display:block;margin-top:8px;font-size:10.5pt;font-weight:600;color:var(--green-deep)}
   }
-  .pl-print-phone{display:none}
 </style>
 </head>
 <body>
@@ -152,11 +170,23 @@
 
       <p class="pl-promise"><b>Every loaf is made with organic flour, organic ingredients, and avocado oil only — never seed oils.</b><br>
       Happy to pre-slice any bread — just keep sliced loaves in an airtight container for freshness.</p>
-      <p class="pl-lead">Three days needed after ordering</p>
+      <p class="pl-lead">Breads need three days after ordering</p>
+
+      <div class="pl-sheet">
+      <!-- ============ PASTURE ============ -->
+      <div class="pl-sec">
+        <div class="pl-sec-head"><span class="script">from the pasture</span><h2>Pasture Raised</h2></div>
+
+        <div class="pl-row">
+          <span class="nm">Whole Chicken <span class="qt">3&ndash;5 lb avg</span></span><span class="dots"></span>
+          <span class="p">$5<span class="u">per lb</span></span>
+        </div>
+        <p class="pl-note">Pasture raised, non-GMO fed, no soy, no vaccines.</p>
+      </div>
 
       <!-- ============ SANDWICH BREAD ============ -->
       <div class="pl-sec">
-        <div class="pl-sec-head"><span class="script">from the kitchen</span><h2>Sandwich Bread</h2></div>
+        <div class="pl-sec-head"><span class="script">from the kitchen</span><h2>Sourdough Sandwich Bread</h2></div>
         <div class="pl-cols"><span>Half Loaf</span><span>Whole Loaf</span></div>
 
         <div class="pl-row">
@@ -166,11 +196,15 @@
         <p class="pl-note">Great for sandwiches and school lunches.</p>
 
         <div class="pl-row">
-          <span class="nm">Jalapeño Cheddar Sandwich Loaf</span><span class="dots"></span>
+          <span class="nm">Jalape&ntilde;o Cheddar Sandwich Loaf</span><span class="dots"></span>
           <span class="p">$10</span><span class="p">$18</span>
         </div>
-        <p class="pl-note">Sharp cheddar with a gentle jalapeño heat.</p>
+        <p class="pl-note">Sharp cheddar with a gentle jalape&ntilde;o heat.</p>
 
+        <div class="pl-row">
+          <span class="nm">Blueberry Lemon Sandwich Loaf</span><span class="dots"></span>
+          <span class="p">$10</span><span class="p">$18</span>
+        </div>
       </div>
 
       <!-- ============ ARTISAN LOAVES ============ -->
@@ -180,36 +214,79 @@
 
         <div class="pl-row">
           <span class="nm">Plain Sourdough</span><span class="dots"></span>
-          <span class="p">$6</span>
+          <span class="p">$10</span>
         </div>
 
         <div class="pl-row">
-          <span class="nm">Jalapeño Cheddar Sourdough</span><span class="dots"></span>
-          <span class="p">$11</span>
+          <span class="nm">Jalape&ntilde;o Cheddar Sourdough</span><span class="dots"></span>
+          <span class="p">$12</span>
         </div>
 
         <div class="pl-row">
           <span class="nm">Blueberry Lemon Sourdough</span><span class="dots"></span>
           <span class="p">$12</span>
         </div>
-        <p class="pl-note">Finished with a <em>wild blackberry syrup</em> from berries picked along our fence rows.</p>
+
+        <div class="pl-row">
+          <span class="nm">Dill Pickle <span class="amp">&amp;</span> Havarti Sourdough</span><span class="dots"></span>
+          <span class="p">$16</span>
+        </div>
+
+        <div class="pl-row">
+          <span class="nm">Blueberry Goat Cheese Sourdough</span><span class="dots"></span>
+          <span class="p">$16</span>
+        </div>
+      </div>
+
+      <!-- ============ FARMHOUSE SWEETS ============ -->
+      <div class="pl-sec">
+        <div class="pl-sec-head"><span class="script">farmhouse sweets</span><h2>Sweets</h2></div>
+
+        <div class="pl-row">
+          <span class="nm">Chocolate Chip Cookies</span><span class="dots"></span>
+          <span class="p">$12<span class="u">6-pack</span></span><span class="p">$24<span class="u">dozen</span></span>
+        </div>
+
+        <div class="pl-row">
+          <span class="nm">Mema&rsquo;s Homemade Fried Pies</span><span class="dots"></span>
+          <span class="p">$5<span class="u">each</span></span>
+        </div>
+        <p class="pl-note">A family favorite, made from scratch.</p>
+      </div>
+
+      <!-- ============ FARMHOUSE ESSENTIALS ============ -->
+      <div class="pl-sec">
+        <div class="pl-sec-head"><span class="script">farmhouse essentials</span><h2>Tallow &amp; Laundry Soap</h2></div>
+
+        <div class="pl-row">
+          <span class="nm">Whipped Tallow Moisturizer <span class="qt">2 oz</span></span><span class="dots"></span>
+          <span class="p">$12</span>
+        </div>
+        <p class="pl-note"><b>Available scents:</b> <span class="pl-scents">Sun-Kissed · Heavenly · Frontier · Vanilla Bean · Pumpkin Patch · Thousand Dreams · Farmhouse Linen · No More Bugs <em>(Citronella)</em></span></p>
+
+        <div class="pl-row">
+          <span class="nm">Laundry Soap <span class="qt">32 oz</span></span><span class="dots"></span>
+          <span class="p">$15</span>
+        </div>
+        <p class="pl-note"><b>Available scents:</b> <span class="pl-scents">Clean Cotton · Narcissist · Farmhouse Linen <em>(Clean Cotton + Narcissist blend)</em></span></p>
       </div>
 
       <!-- ============ FROM THE FARM ============ -->
       <div class="pl-sec">
-        <div class="pl-sec-head"><span class="script">from the farm</span><h2>Eggs · Flour</h2></div>
+        <div class="pl-sec-head"><span class="script">from the farm</span><h2>Eggs &middot; Flour</h2></div>
 
         <div class="pl-row">
-          <span class="nm">Fresh Organic Eggs</span><span class="dots"></span>
+          <span class="nm">Fresh Eggs</span><span class="dots"></span>
           <span class="p">$4<span class="u">dozen</span></span>
         </div>
-        <p class="pl-note">Free range and non-GMO — gathered every morning, unwashed so the bloom keeps them fresh.</p>
+        <p class="pl-note">Free range and non-GMO &mdash; gathered every morning, unwashed to keep them fresh.</p>
 
         <div class="pl-row">
-          <span class="nm">Freshly Milled Flour</span><span class="dots"></span>
+          <span class="nm">Organic Freshly Milled Flour</span><span class="dots"></span>
           <span class="p">$6<span class="u">per lb</span></span>
         </div>
-        <p class="pl-note">Hard White or Soft Red, milled to order — <em>special wheat requests welcome.</em></p>
+        <p class="pl-note">Hard White or Soft Red, milled to order &mdash; <em>special wheat requests welcome.</em></p>
+      </div>
       </div>
 
       <!-- ============ CTA ============ -->

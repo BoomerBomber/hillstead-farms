@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-19",
+  "updated": "2026-12-05",
   "note": "",
   "items": {
     "eggs": {
@@ -10,17 +10,33 @@
       "status": "ask",
       "note": "Text to reserve the next bake"
     },
-    "produce": {
-      "status": "season",
-      "note": ""
-    },
     "chicken": {
       "status": "ask",
+      "note": ""
+    },
+    "cookies": {
+      "status": "ask",
+      "note": ""
+    },
+    "friedpies": {
+      "status": "ask",
+      "note": ""
+    },
+    "produce": {
+      "status": "season",
       "note": ""
     },
     "flour": {
       "status": "available",
       "note": "Milled to order"
+    },
+    "tallow": {
+      "status": "ask",
+      "note": ""
+    },
+    "laundry": {
+      "status": "ask",
+      "note": ""
     }
   }
 }
